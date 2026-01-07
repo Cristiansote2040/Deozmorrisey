@@ -1,0 +1,19 @@
+{
+  "name": "9ad9asd9jasjd9as",
+  "version": "1.0.0",
+  "description": "El nombre esta creador por ia ok",
+  "license": "ISC",
+  "author": "Eliot smi",
+  "type": "module",
+  "main": "ARDILLA.js",
+  "scripts": {
+    "dev":"nodemon ARDILLA",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
